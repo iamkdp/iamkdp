@@ -51,8 +51,9 @@
 | Project | What It Is | Stack |
 |---------|-----------|-------|
 | [**Momentum**](https://github.com/iamkdp/momentum-productivity-app) | Gamified productivity app — streak engine, weighted scoring, analytics dashboard | Node · Express · MongoDB · React |
+| [**KisanKart**](https://github.com/iamkdp/kisankart ) | Farmer-vendor marketplace with role-based auth, product listings, order management | Node · Express · MongoDB · React |
 | [**TriviaTrove**](https://github.com/iamkdp/TriviaTrove) | Real-time quiz platform with Firebase auth and dark-mode UI | React · Firebase · Tailwind |
-| 🚧 **KisanKart** *(in progress)* | Farmer-vendor marketplace with role-based auth, product listings, order management | Node · Express · MongoDB · React |
+
 
 ---
 
